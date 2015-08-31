@@ -18,3 +18,8 @@ The GridTrak PMU is a hardware sensor designed to measure and transmit AC Synchr
 * Compatible with openPDC for extended application and systems development
 
 The GridTrak concept filters out the original wave form, harmonics, and distortion by the square wave conversion of the analog input signal to a digital signal. If you need to measure or observe wave form distortion or harmonics, this is not the PMU for the job.
+
+Description | Photo |
+----- | ----- |
+**Photo - GridTrak Model A, Rev 9.5 kit**<br /> **Operational Open Source SynchroPhasor PMU with GPS Integration.** | <img src="http://download.codeplex.com/Download?ProjectName=gridtrak&amp;DownloadId=361556" alt="" width="449" /> |
+  |   |
