@@ -21,5 +21,5 @@ The GridTrak concept filters out the original wave form, harmonics, and distorti
 
 Description | Photo |
 ----- | ----- |
-**Photo - GridTrak Model A, Rev 9.5 kit**<br /> **Operational Open Source SynchroPhasor PMU with GPS Integration.** | <img src="http://download.codeplex.com/Download?ProjectName=gridtrak&amp;DownloadId=361556" src="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/Wiki.github/Open_Source_SynchroPhasor_PUM_Project/GridTrak_PMU_Mod_A_9-7_web.jpg" alt="" width="449" /> |
+**Photo - GridTrak Model A, Rev 9.5 kit**<br /> **Operational Open Source SynchroPhasor PMU with GPS Integration.** | <img src="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/Wiki.github/Open_Source_SynchroPhasor_PUM_Project/GridTrak_PMU_Mod_A_9-7_web.jpg" alt="" width="449" /> |
   |   |
