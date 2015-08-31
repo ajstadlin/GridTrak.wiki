@@ -1,13 +1,10 @@
 # Open Source SynchroPhasor PMU Project
 #### Project Description
-The Open Source SynchroPhasor PMUs Project provides resources that enable you to build your own SynchroPhasor measuring sensors for use with the openPDC project, research, development, or electric grid observation.
-
-* Open source resources enabling you to construct your own PMU for research, experimentation, development, or fun. The information provided here is intended to be reproducible, repeatable, and reusable in your own projects.
-* The open source resources hosted here can be used with the openPDC - Open Source Phasor Data Concentrator project software.
-* **If you have an open source PMU, please let us know so we can include a description and links to your project.**
+The Open Source SynchroPhasor PMU Project provides resources that enable you to construct your own SynchroPhasor measuring sensor called a *PMU*.  The resources in this project are intended to be open source, reproducible, repeatable, and reusable in your own projects.
+* The Open Source PMU can be used with the openPDC - Open Source Phasor Data Concentrator project software.
 
 ## GridTrak Open Source PMU (GTosPMU)
-### How GridTrak Open Source PMU (GTosPMU) Works:
+### How the GridTrak Open Source PMU (GTosPMU) Works
 The GridTrak PMU is a hardware sensor designed to measure and transmit AC SynchroPhasor Frequency, Phase Angle, and Magnitude digitally by:
 
 * Converts the AC signal to complimentary square waves using a operatonal amplifier and precision voltage reference
