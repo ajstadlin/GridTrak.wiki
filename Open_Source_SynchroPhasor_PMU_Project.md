@@ -23,3 +23,4 @@ Description | Photo |
 ----- | ----- |
 **Photo - GridTrak Model A, Rev 9.5 kit**<br /> **Operational Open Source SynchroPhasor PMU with GPS Integration.** | <img src="http://download.codeplex.com/Download?ProjectName=gridtrak&amp;DownloadId=361556" alt="" width="449" /> |
   |   |
+**Photo - Testing a GridTrak Model A PMU with Garmin GPS 15xL-W.**<br />**A bypass capacitor (upper right) is added to the PPS to reduce transient false signals.** <br />**Two serial port connections are shown.  A completed Model A PMU will only require 1 serial port connection for operation, however, the second serial port remains available for direct PC to GPS connection for development and diagnostics.** | <img src="http://download.codeplex.com/Download?ProjectName=gridtrak&amp;DownloadId=294840" alt="" width="449" height="276" /> |
