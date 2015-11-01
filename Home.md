@@ -1,6 +1,4 @@
 <html lang="en">
-<head>
-</head>
 <body>
 <!--HtmlToGmd.Body-->
 <div id="NavigationMenu">
@@ -18,6 +16,8 @@
 </div>
 <hr />
 <!--/HtmlToGmd.Body-->
+
+
 <div class="WikiContent">
 <div class="wikidoc">
 <p><strong>Project Description</strong> <br>
@@ -28,8 +28,9 @@ The Open Source SynchroPhasor PMUs Project provides resources that enable you to
 </li><li>The open source resources hosted here can be used with the openPDC - Open Source Phasor Data Concentrator project software.
 </li><li><strong>If you have an open source PMU, please let us know so we can include a description and links to your project.
 </strong></li></ul>
+<h1>
 <hr>
-<h1>GridTrak - <a href="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/wiki/GTosPMU.md">
+GridTrak - <a href="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/wiki/GridTrak_Open_Source_PMU_-GTosPMU-.md">
 Open Source PMU (GTosPMU)</a></h1>
 <h3>How GridTrak Open Source PMU (GTosPMU) Works:</h3>
 <p>The GridTrak PMU is a hardware sensor designed to measure and transmit AC SynchroPhasor Frequency, Phase Angle, and Magnitude digitally by:</p>
@@ -80,8 +81,6 @@ Open Source PMU (GTosPMU)</a></h1>
 <hr>
 <h2><a href="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/wiki/Open_Source_PMU_Comparison.md">Open Source PMUs Compared</a></h2>
 </div>
-
-            
 </div>
 
 <hr />
