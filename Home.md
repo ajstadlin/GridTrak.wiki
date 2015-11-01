@@ -16,8 +16,6 @@
 </div>
 <hr />
 <!--/HtmlToGmd.Body-->
-
-
 <div class="WikiContent">
 <div class="wikidoc">
 <p><strong>Project Description</strong> <br>
@@ -26,12 +24,9 @@ The Open Source SynchroPhasor PMUs Project provides resources that enable you to
 <ul>
 <li>Open source resources enabling you to construct your own PMU for research, experimentation, development, or fun. The information provided here is intended to be reproducible, repeatable, and reusable in your own projects.
 </li><li>The open source resources hosted here can be used with the openPDC - Open Source Phasor Data Concentrator project software.
-</li><li><strong>If you have an open source PMU, please let us know so we can include a description and links to your project.
-</strong></li></ul>
-<h1>
+</li><li><strong>If you have an open source PMU, please let us know so we can include a description and links to your project.</strong></li></ul>
 <hr>
-GridTrak - <a href="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/wiki/GridTrak_Open_Source_PMU_-GTosPMU-.md">
-Open Source PMU (GTosPMU)</a></h1>
+<h1>GridTrak - <a href="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/wiki/GridTrak_Open_Source_PMU_-GTosPMU-.md">Open Source PMU (GTosPMU)</a></h1>
 <h3>How GridTrak Open Source PMU (GTosPMU) Works:</h3>
 <p>The GridTrak PMU is a hardware sensor designed to measure and transmit AC SynchroPhasor Frequency, Phase Angle, and Magnitude digitally by:</p>
 <ul>
@@ -69,26 +64,13 @@ Open Source PMU (GTosPMU)</a></h1>
 </tr>
 </tbody>
 </table>
-<hr>
-<h1>OpenPMU - <a href="http://www.openpmu.org">www.openpmu.org</a>&nbsp; and&nbsp;
-<a href="http://openpmu.codeplex.com">OpenPMU on CodePlex</a></h1>
-<h3>How OpenPMU works:</h3>
-<p>OpenPMU is essentially hardware agnostic, being able to acquire waveform data via:</p>
-<ul>
-<li>National Instruments NI-DAQ </li><li>Soundcards </li><li>Netduino GPS Disciplined Ethernet DAQ </li></ul>
-<p>The waveform sample data is read by PC in the Python development environment.&nbsp; Python provides a library of functions and tools similar to MATLAB.&nbsp; The estimated Synchrophasors can then be transmitted onwards in either plain text or IEEE C37.118
- format.&nbsp; Synchrophasors can be stored in a historian system, e.g. Pi Server.</p>
-<hr>
-<h2><a href="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/wiki/Open_Source_PMU_Comparison.md">Open Source PMUs Compared</a></h2>
 </div>
 </div>
-
 <hr />
 <div class="footer">
 Last edited <span class="smartDate" title="4/25/2012 3:57:56 AM" LocalTimeTicks="1335351476">Apr 25, 2012 at 3:57 AM</span> by <a id="wikiEditByLink" href="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/wiki/Contributors/ajstadlin.md">ajstadlin</a>, version 46<br />
 <!--HtmlToGmd.Migration-->Migrated from <a href="http://gridtrak.codeplex.com">CodePlex</a> Oct 30, 2015 by <a href="https://github.com/ajstadlin/GridTrak/blob/master/Documentation/wiki/Contributors/ajstadlin.md">ajs</a><!--/HtmlToGmd.Migration-->
 </div>
-
 <!--HtmlToGmd.Foot-->
 <div id="copyright">
 <hr />
